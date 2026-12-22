@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rahul Sharma | Moodle, Laravel and WordPress Developer</title>
+<meta name="description" content="I build learning platforms, web apps and automations. Available for remote work.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0f1c;--soft:#111a2e;--ink:#eef3ff;--mute:#9fadca;--line:#22304f;--a:#4cc9f0;--b:#7b8cff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 "Space Grotesk",system-ui,sans-serif;background-image:radial-gradient(700px 500px at 85% 0,#4cc9f026,transparent),linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:100% 100%,44px 44px,44px 44px}
+.w{max-width:1120px;margin:auto;padding:0 22px}
+h1,h2,h3{line-height:1.15}
+h1{font-size:clamp(2.4rem,5.5vw,4rem);letter-spacing:-.03em;background:linear-gradient(100deg,#fff 40%,var(--a));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(1.7rem,3.5vw,2.3rem);margin-bottom:26px}
+h3{font-size:1.15rem;margin-bottom:8px}
+p,li{color:var(--mute)}
+a{color:var(--a)}
+nav,nav div{display:flex;gap:24px;flex-wrap:wrap}
+nav{justify-content:space-between;padding:20px 0}
+nav a{text-decoration:none;color:var(--ink)}
+.btn{display:inline-block;background:var(--a);color:#061020;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:700;box-shadow:0 0 28px #4cc9f055}
+.alt{background:none;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center;padding:72px 0}
+.hero p{font-size:1.2rem;margin:22px 0 30px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.panel{background:#070b15;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 80px #0009,0 0 60px #7b8cff22}
+.panel::before{content:"● ● ●";display:block;padding:8px 16px;color:var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;flex-wrap:wrap;background:var(--soft)}
+.tabs button{font:inherit;background:none;border:0;border-top:2px solid transparent;color:var(--mute);padding:9px 16px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#070b15;border-color:var(--a);color:var(--ink)}
+#out{min-height:210px;padding:18px 20px;counter-reset:n;font-family:ui-monospace,monospace;font-size:.95rem}
+#out li{list-style:none;padding:12px 0;counter-increment:n;color:#cfe6ff}
+#out li::before{content:counter(n);color:#4a5a80;margin-right:18px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.stats>div,.card,.work article,details,.steps li{background:linear-gradient(160deg,var(--soft),#0c1324);border:1px solid var(--line);border-radius:14px;padding:24px;color:var(--mute)}
+b.n{display:block;font-size:2.6rem;color:var(--a)}
+section{padding:84px 0 0}
+.grid,.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.work{display:grid}
+.work h2{grid-column:1/-1;margin-bottom:8px}
+.work article:first-of-type{grid-column:1/-1;border-color:var(--b)}
+.card:hover,.work article:hover{border-color:var(--a)}
+details{margin-bottom:12px;padding:18px 22px}
+summary{cursor:pointer;color:var(--ink)}
+.steps{list-style-position:inside}
+.steps li{padding:12px 18px;margin-bottom:10px}
+.cta{text-align:center;margin:90px 0 30px;padding:60px 24px;border:1px solid var(--b);border-radius:20px;background:radial-gradient(circle at 50% 0,#7b8cff40,transparent 70%),var(--soft)}
+.cta p{margin:12px 0 22px}
+footer{padding-bottom:30px;text-align:center;color:var(--mute);font-size:.9rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:40px 0}nav div{gap:14px}}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><b>Rahul Sharma</b><div><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="packages.html">Packages</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<div>
+<h1>Moodle, Laravel and WordPress development for teams that need it to work.</h1>
+<p>I’m Rahul Sharma, a full stack developer in India. I build and fix learning platforms and web apps, and connect them to the tools your team already uses.</p>
+<div class="acts"><a class="btn" href="#contact">Start a project</a><a class="btn alt" href="#work">See my work</a></div>
+</div>
+<div class="panel">
+<div class="tabs"><button aria-pressed="true">Moodle</button><button aria-pressed="false">Laravel</button><button aria-pressed="false">WordPress</button><button aria-pressed="false">AI</button></div>
+<ul id="out" aria-live="polite"></ul>
+</div>
+</header>
+
+<div class="stats">
+<div><b class="n">5+</b>years in web development</div>
+<div><b class="n">30+</b>websites developed and customized</div>
+<div><b class="n">4</b>Moodle plugin types built</div>
+</div>
+
+<section id="services"><h2>How I can help</h2><div class="grid">
+<div class="card"><h3>Moodle and LMS</h3><p>Custom plugins, themes, multi-tenant IOMAD setups, upgrades and migrations.</p></div>
+<div class="card"><h3>Web applications</h3><p>PHP and Laravel apps with REST APIs, payment gateways and tuned databases.</p></div>
+<div class="card"><h3>WordPress</h3><p>Custom plugins and themes, client websites, speed and technical SEO.</p></div>
+<div class="card"><h3>Automation and AI</h3><p>Chatbots, CRM sync, WhatsApp ticketing and content automation.</p></div>
+</div></section>
+
+<section><h2>Jobs you can bring to me</h2><div class="grid"><div class="card"><h3>“Our Moodle is on an old version.”</h3><p>I can plan and carry out the upgrade or migration, with your data protected.</p></div><div class="card"><h3>“Each client needs a separate portal.”</h3><p>I can set up IOMAD with separate branding, roles and admin dashboards.</p></div><div class="card"><h3>“We copy data between tools by hand.”</h3><p>I can connect your LMS or website to your CRM and helpdesk using APIs and webhooks.</p></div><div class="card"><h3>“Our WordPress site is slow.”</h3><p>I can work on Core Web Vitals, database queries and theme or plugin code.</p></div><div class="card"><h3>“Students keep asking the same questions.”</h3><p>I can add an AI chatbot or live chat inside your platform.</p></div><div class="card"><h3>“The plugin we need doesn’t exist.”</h3><p>I can build it for Moodle or WordPress around your workflow.</p></div></div></section>
+
+<section id="work" class="work"><h2>Work I’m proud of</h2>
+<article><h3>One platform, many organizations</h3><p>Built an IOMAD Moodle system from scratch. Each organization gets its own data, branding, roles and admin dashboard.</p></article>
+<article><h3>Coding inside the classroom</h3><p>A Moodle plugin where students write and run code in several languages without leaving the LMS. Optimized execution lowered AWS costs.</p></article>
+<article><h3>Support that answers itself</h3><p>An AI chatbot that reduced support tickets, alongside a live chat widget built in-house instead of a paid tool.</p></article>
+<article><h3>A safe major upgrade</h3><p>Upgraded a live Moodle site from 4.0 to the latest version with no data loss.</p></article>
+<article><h3>From WhatsApp to ticket</h3><p>Messages are logged to Google Sheets and raised as support tickets automatically.</p></article>
+<article><h3>A sales CRM in Laravel</h3><p>Inspired by Zoho CRM, styled with Tailwind CSS, with payment gateways for online payments.</p></article>
+<article><h3>Leads to learners, connected</h3><p>Linked Zoho CRM, Zapier, Freshdesk and LeadSquared with the LMS to automate lead capture, onboarding and ticketing.</p></article>
+<article><h3>A post every day, automatically</h3><p>A WordPress plugin that reads titles from an Excel sheet and generates posts and images with the ChatGPT API.</p></article>
+<article><h3>Assessments for classrooms</h3><p>Teachers create classrooms and assign tests; students take them online. Separate teacher, student and admin roles.</p></article>
+</section>
+
+<section id="about"><h2>About me</h2><div class="grid">
+<div><p>I’m Rahul, a developer from India. I’ve worked on EdTech products, client websites and company learning platforms, currently as Senior Full Stack Developer at Codevidhya. I like work where a good build saves people time every day.</p></div>
+<ol class="steps"><li><strong>Understand</strong> your users and the problem.</li><li><strong>Plan</strong> the scope and timeline with you.</li><li><strong>Build</strong> in short sprints you can review.</li><li><strong>Launch</strong>, test and support.</li></ol>
+</div></section>
+
+<section><h2>Tech I work with</h2><div class="grid">
+<div class="card"><h3>Moodle</h3><p>Local, block, mod and auth plugins, core APIs, themes, IOMAD, LTI, upgrades and migrations</p></div>
+<div class="card"><h3>Backend</h3><p>PHP (OOP), Laravel, Python, REST APIs, AJAX, MySQL, PostgreSQL</p></div>
+<div class="card"><h3>Frontend</h3><p>JavaScript, Angular, jQuery, HTML5, CSS3, Tailwind CSS, Bootstrap</p></div>
+<div class="card"><h3>WordPress</h3><p>Plugins, themes, WooCommerce, Elementor, WPBakery, Beaver Builder</p></div>
+<div class="card"><h3>Cloud and quality</h3><p>AWS (EC2, S3, Lightsail), Linux, Apache, Nginx, Git, CI/CD, Postman, testing, code reviews, Agile</p></div>
+<div class="card"><h3>AI, SEO and content</h3><p>OpenAI API, Claude Code, Cursor, GitHub Copilot, technical and on-page SEO, website copywriting</p></div>
+<div class="card"><h3>Familiar with</h3><p>Docker, RAG-based systems, Salesforce</p></div>
+</div></section>
+<section class="work"><h2>Experience and education</h2>
+<article><h3>Codevidhya</h3><p>Senior Full Stack Developer, October 2024 to present</p></article>
+<article><h3>WebInfo Software</h3><p>Full Stack Developer (WordPress and Angular), April 2023 to October 2024</p></article>
+<article><h3>Bitwise Academy</h3><p>WordPress Developer, July 2022 to April 2023</p></article>
+<article><h3>VisionVPro</h3><p>WordPress Developer, performance and optimization, March 2021 to July 2022</p></article>
+<article><h3>B.Tech, Computer Science</h3><p>B.K. Birla Institute of Engineering and Technology, Pilani, 2021, 80%</p></article>
+<article><h3>Diploma, Computer Science</h3><p>Birla Technical Training Institute, Pilani, 2018, 80%. 3rd in Rajasthan state merit.</p></article>
+<p>Languages: English (professional), Hindi (native)</p></section>
+<section><h2>Common questions</h2><details><summary>Can you work on an existing site?</summary><p>Yes. I can debug, customize and extend existing Moodle, PHP and WordPress code.</p></details><details><summary>Do you work remotely?</summary><p>Yes. I’m based in India and work in English or Hindi, including with remote Agile teams.</p></details><details><summary>What should I send first?</summary><p>Your site or platform, what’s going wrong or what you need, and your timeline.</p></details><details><summary>Do you use AI tools?</summary><p>Yes. I use tools such as Claude Code, Cursor and GitHub Copilot to speed up development.</p></details></section>
+<div class="cta" id="contact"><h2>Have something to build?</h2><p>Tell me what you need and when you need it.</p><a class="btn" href="mailto:Rahulsharma10398@gmail.com?subject=Project%20enquiry">Email Rahul</a><p>Email: <a href="mailto:Rahulsharma10398@gmail.com">Rahulsharma10398@gmail.com</a><br>Mobile: <a href="tel:+917665050646">+91 76650 50646</a><br>LinkedIn: <a href="https://www.linkedin.com/in/rahul-sharma-0a9b06160/" target="_blank" rel="noopener">rahul-sharma-0a9b06160</a></p></div>
+<footer>© 2026 Rahul Sharma</footer>
+</div>
+<script>
+const d={Moodle:['Activity, block and auth plugins','Multi-tenant IOMAD portals','Upgrades and migrations'],Laravel:['Sales CRM with Tailwind CSS','Payment gateway integration','REST APIs and webhooks'],WordPress:['Custom plugins and themes','Learning assessment tools','Core Web Vitals fixes'],AI:['Student support chatbots','Daily auto-post generation','OpenAI API integration']};
+const out=document.getElementById('out'),btns=document.querySelectorAll('.tabs button');
+function show(b){btns.forEach(x=>x.setAttribute('aria-pressed',x===b));out.innerHTML=d[b.textContent].map(t=>'<li>'+t+'</li>').join('')}
+btns.forEach(b=>b.onclick=()=>show(b));show(btns[0]);
+</script>
+</body>
+</html>
